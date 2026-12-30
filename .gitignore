@@ -4,3 +4,5 @@ proof/door1-first-call.json
 proof/door2-chat-log.json
 proof/door3-save.json
 proof/chat-log.md
+proof-iv-vi/
+run_doors.py

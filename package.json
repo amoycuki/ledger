@@ -1,1 +1,15 @@
-{"name":"advent-0g-doors-1-3","private":true,"scripts":{"build-notes":"node src/build-notes.mjs","door1":"node src/door1.mjs","door2":"node src/door2.mjs","dry":"node src/door1.mjs --dry && node src/door2.mjs --dry && node src/build-notes.mjs && node src/save.mjs --dry --with notes.md","proof":"node src/proof.mjs","save":"node src/save.mjs"},"type":"module","version":"0.1.0"}
+{
+  "name": "ledger-advent-0g",
+  "scripts": {
+    "build-notes": "node src/build-notes.mjs",
+    "door1": "node src/door1.mjs",
+    "door2": "node src/door2.mjs",
+    "dry": "node src/door1.mjs --dry && node src/door2.mjs --dry && node src/door7.mjs --dry",
+    "proof": "node src/proof.mjs",
+    "save": "node src/save.mjs",
+    "door7": "node src/door7.mjs"
+  },
+  "type": "module",
+  "version": "1.0.0",
+  "description": "Ledger - a bounty-hunting agent that remembers why (Advent of 0G, 0gm-2.0)"
+}
